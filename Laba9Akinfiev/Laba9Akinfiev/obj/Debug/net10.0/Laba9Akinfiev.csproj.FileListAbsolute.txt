@@ -1,0 +1,30 @@
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.exe
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.deps.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.runtimeconfig.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.AssemblyInfoInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.AssemblyInfo.cs
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.csproj.CoreCompileInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\refint\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.genruntimeconfig.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\ref\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Информатика в приложении к отрасли\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Aki.94BF2873.Up2Date
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.exe
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.deps.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.runtimeconfig.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\bin\Debug\net10.0\Laba9Akinfiev.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.AssemblyInfoInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.AssemblyInfo.cs
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.csproj.CoreCompileInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\refint\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Akinfiev.genruntimeconfig.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\ref\Laba9Akinfiev.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba9Akinfiev\Laba9Akinfiev\obj\Debug\net10.0\Laba9Aki.94BF2873.Up2Date
