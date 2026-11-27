@@ -1,0 +1,54 @@
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfoInputs.cache
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfo.cs
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.CoreCompileInputs.cache
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.App.exe
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.App.deps.json
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.App.runtimeconfig.json
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.Library.dll
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\bin\Debug\net8.0\Lab10.Library.pdb
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.AssemblyReference.cache
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.Up2Date
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\refint\Lab10.App.dll
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\Lab10.App.genruntimeconfig.cache
+C:\Users\Evgen\Desktop\Lab10_Variant1\Lab10.App\obj\Debug\net8.0\ref\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.exe
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.deps.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.runtimeconfig.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.Library.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.Library.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.AssemblyReference.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfoInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfo.cs
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.CoreCompileInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.Up2Date
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\refint\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.genruntimeconfig.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\ref\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.exe
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.deps.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.runtimeconfig.json
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.Library.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\bin\Debug\net8.0\Lab10.Library.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.AssemblyReference.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfoInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.AssemblyInfo.cs
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.CoreCompileInputs.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.csproj.Up2Date
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\refint\Lab10.App.dll
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.pdb
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\Lab10.App.genruntimeconfig.cache
+C:\Users\Evgen\Desktop\учёба\2 курс\Объектно-Ориентрированное Программирование\Laba10Akinfiev\Laba10Variant1Akinfiev\Lab10.App\obj\Debug\net8.0\ref\Lab10.App.dll

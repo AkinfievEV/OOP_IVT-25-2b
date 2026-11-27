@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Evgen\\Desktop\\\u0443\u0447\u0451\u0431\u0430\\2 \u043A\u0443\u0440\u0441\\\u041E\u0431\u044A\u0435\u043A\u0442\u043D\u043E-\u041E\u0440\u0438\u0435\u043D\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Laba10Akinfiev\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C6E24787-6AA9-C29A-2025-7D3112CB98ED}|Laba10Variant1Akinfiev\\Lab10.Tests\\Lab10.Tests.csproj|c:\\users\\evgen\\desktop\\\u0443\u0447\u0451\u0431\u0430\\2 \u043A\u0443\u0440\u0441\\\u043E\u0431\u044A\u0435\u043A\u0442\u043D\u043E-\u043E\u0440\u0438\u0435\u043D\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u043F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\laba10akinfiev\\laba10variant1akinfiev\\lab10.tests\\persontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C6E24787-6AA9-C29A-2025-7D3112CB98ED}|Laba10Variant1Akinfiev\\Lab10.Tests\\Lab10.Tests.csproj|solutionrelative:laba10variant1akinfiev\\lab10.tests\\persontests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PersonTests.cs",
+              "DocumentMoniker": "C:\\Users\\Evgen\\Desktop\\\u0443\u0447\u0451\u0431\u0430\\2 \u043A\u0443\u0440\u0441\\\u041E\u0431\u044A\u0435\u043A\u0442\u043D\u043E-\u041E\u0440\u0438\u0435\u043D\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Laba10Akinfiev\\Laba10Variant1Akinfiev\\Lab10.Tests\\PersonTests.cs",
+              "RelativeDocumentMoniker": "Laba10Variant1Akinfiev\\Lab10.Tests\\PersonTests.cs",
+              "ToolTip": "C:\\Users\\Evgen\\Desktop\\\u0443\u0447\u0451\u0431\u0430\\2 \u043A\u0443\u0440\u0441\\\u041E\u0431\u044A\u0435\u043A\u0442\u043D\u043E-\u041E\u0440\u0438\u0435\u043D\u0442\u0440\u0438\u0440\u043E\u0432\u0430\u043D\u043D\u043E\u0435 \u041F\u0440\u043E\u0433\u0440\u0430\u043C\u043C\u0438\u0440\u043E\u0432\u0430\u043D\u0438\u0435\\Laba10Akinfiev\\Laba10Variant1Akinfiev\\Lab10.Tests\\PersonTests.cs",
+              "RelativeToolTip": "Laba10Variant1Akinfiev\\Lab10.Tests\\PersonTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-27T19:49:29.146Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

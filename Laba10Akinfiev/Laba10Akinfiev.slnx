@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Laba10Variant1Akinfiev/Lab10.App/Lab10.App.csproj" />
+  <Project Path="Laba10Variant1Akinfiev/Lab10.Library/Lab10.Library.csproj" />
+  <Project Path="Laba10Variant1Akinfiev/Lab10.Tests/Lab10.Tests.csproj" />
+</Solution>
